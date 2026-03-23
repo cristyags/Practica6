@@ -1,0 +1,27 @@
+@import "tailwindcss";
+
+:root {
+  color-scheme: dark;
+}
+
+html,
+body {
+  min-height: 100%;
+}
+
+body {
+  background:
+    radial-gradient(circle at top, rgba(255, 255, 255, 0.08), transparent 28%),
+    radial-gradient(circle at 80% 0%, rgba(96, 165, 250, 0.12), transparent 20%),
+    linear-gradient(180deg, #050506 0%, #09090b 48%, #0b1120 100%);
+  color: #fafafa;
+}
+
+* {
+  border-color: inherit;
+}
+
+::selection {
+  background: rgba(255, 255, 255, 0.22);
+  color: #ffffff;
+}
